@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases & local logs
+*.db
+*.log
+
+# Serialized ML Models
+backend/models/best_regressor.pkl
+backend/models/best_classifier.pkl
+backend/models/scaler.pkl
+backend/models/model_metrics.json
+backend/dataset/student_data.csv
+
+# Node JS
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor Config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
